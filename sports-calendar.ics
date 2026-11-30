@@ -247,8 +247,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏎️ F1 — Azerbaijan GP — Race — 5 days before
 TRIGGER:-P5D
-END:VALARM
-BEGIN:VALARM
+END:VALARMBEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏎️ F1 — Azerbaijan GP — Race — 1 day before
 TRIGGER:-P1D
@@ -497,8 +496,7 @@ SUMMARY:⚽ Tottenham — at Manchester United (Premier League)
 DTSTART:20261010T163000Z
 DTEND:20261010T184500Z
 BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽ Tottenham — at Manchester United (Premier League) — 5 days before
+ACTION:DISPLAYDESCRIPTION:⚽ Tottenham — at Manchester United (Premier League) — 5 days before
 TRIGGER:-P5D
 END:VALARM
 BEGIN:VALARM
@@ -747,8 +745,7 @@ BEGIN:VEVENT
 UID:spirit-2026-10-25-tyloo@jackallege17-sports
 DTSTAMP:20261025T195328Z
 SUMMARY:🐉 Team Spirit — vs TYLOO (PGL Masters Bucharest 2026)
-DTSTART:20261025T080000Z
-DTEND:20261025T110000Z
+DTSTART:20261025T080000ZDTEND:20261025T110000Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🐉 Team Spirit — vs TYLOO (PGL Masters Bucharest 2026) — 5 days before
@@ -997,8 +994,7 @@ END:VALARM
 END:VEVENT
 
 BEGIN:VEVENT
-UID:umich-2026-11-07-michigan-state@jackallege17-sports
-DTSTAMP:20261101T180000Z
+UID:umich-2026-11-07-michigan-state@jackallege17-sportsDTSTAMP:20261101T180000Z
 SUMMARY:〽️ Michigan Football — vs Michigan State
 DTSTART:20261108T003000Z
 DTEND:20261108T043000Z
@@ -1248,7 +1244,6 @@ DESCRIPTION:🏎️ F1 — Las Vegas GP — Race — 2 hours before
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 UID:umd-2026-11-28-penn-state@jackallege17-sports
 DTSTAMP:20260921T120000Z
@@ -1494,6 +1489,10 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Tottenham — vs Brighton & Hove Albion (Premier League) — 1 day before
 TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Tottenham — vs Brighton & Hove Albion (Premier League) — 2 hours beforeTRIGGER:-PT2H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1747,8 +1746,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Tottenham — vs Nottingham Forest (Premier League) — 1 day before
 TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
+END:VALARMBEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Tottenham — vs Nottingham Forest (Premier League) — 2 hours before
 TRIGGER:-PT2H
@@ -1997,8 +1995,7 @@ SUMMARY:🏎️ F1 — Miami GP — Race — TBA
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 DESCRIPTION:Official 2027 F1 Race date confirmed. Start time TBC; all-day placeholder until Formula1.com publishes the official race start time.
-BEGIN:VALARM
-ACTION:DISPLAY
+BEGIN:VALARMACTION:DISPLAY
 DESCRIPTION:🏎️ F1 — Miami GP — Race — TBA — 5 days before
 TRIGGER:-P5D
 END:VALARM
@@ -2247,8 +2244,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏎️ F1 — Belgian GP — Race — TBA — Today at 9:00 AM
 TRIGGER:PT9H
-END:VALARM
-END:VEVENT
+END:VALARMEND:VEVENT
 
 BEGIN:VEVENT
 UID:f1-2027-hungary-race@jackallege17-sports
@@ -2497,8 +2493,7 @@ DESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 5 days before
 TRIGGER:-P5D
 END:VALARM
 BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 1 day before
+ACTION:DISPLAYDESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 1 day before
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
@@ -2747,8 +2742,7 @@ END:VALARM
 END:VEVENT
 
 BEGIN:VEVENT
-UID:spurs-2026-09-05-nottingham-forest@jackallege17-sports
-DTSTAMP:20261130T121400Z
+UID:spurs-2026-09-05-nottingham-forest@jackallege17-sportsDTSTAMP:20261130T121400Z
 SUMMARY:⚽ Tottenham — at Nottingham Forest (Premier League)
 DTSTART:20260905T140000Z
 DTEND:20260905T161500Z
@@ -2998,7 +2992,6 @@ DESCRIPTION:〽️ Michigan Football — vs Eastern Michigan — TBA — Today a
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 UID:umd-2030-wake-forest@jackallege17-sports
 DTSTAMP:20261128T120000Z
@@ -3247,6 +3240,10 @@ TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:🏎️ F1 — Canadian GP — Race — 2 hours beforeTRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:🏎️ F1 — Canadian GP — Race — 2 hours before
 TRIGGER:-PT2H
 END:VALARM
@@ -3458,4 +3455,3 @@ DESCRIPTION:⚽ Tottenham — vs Charlton Athletic (Carabao Cup) — 2 hours bef
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
-
