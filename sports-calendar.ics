@@ -3483,4 +3483,27 @@ END:VEVENT
 
 
 
+BEGIN:VEVENT
+UID:spirit-2026-12-02-astralis@jackallege17-sports
+DTSTAMP:20261201T191503Z
+SUMMARY:🐉 Team Spirit — vs Astralis (PGL Major Singapore 2026 — Stage 3 Round 1)
+DTSTART:20261202T063000Z
+DTEND:20261202T093000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🐉 Team Spirit — vs Astralis (PGL Major Singapore 2026) — 5 days before
+TRIGGER:-P5D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🐉 Team Spirit — vs Astralis (PGL Major Singapore 2026) — 1 day before
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🐉 Team Spirit — vs Astralis (PGL Major Singapore 2026) — 2 hours before
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+
 END:VCALENDAR
