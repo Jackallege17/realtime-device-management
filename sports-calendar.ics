@@ -3205,6 +3205,30 @@ END:VEVENT
 
 
 BEGIN:VEVENT
+UID:f1-2026-bahrain-race@jackallege17-sports
+DTSTAMP:20261201T170554Z
+SUMMARY:🏎️ F1 — Bahrain GP (Sakhir) — Race
+DTSTART:20260412T150000Z
+DTEND:20260412T173000Z
+DESCRIPTION:Original April Sakhir round; race start 18:00 Bahrain local time (UTC+3).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏎️ F1 — Bahrain GP (Sakhir) — Race — 5 days before
+TRIGGER:-P5D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏎️ F1 — Bahrain GP (Sakhir) — Race — 1 day before
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏎️ F1 — Bahrain GP (Sakhir) — Race — 2 hours before
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
 UID:f1-2026-miami-race@jackallege17-sports
 DTSTAMP:20261130T030933Z
 SUMMARY:🏎️ F1 — Miami GP — Race
