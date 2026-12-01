@@ -497,7 +497,8 @@ SUMMARY:⚽ Tottenham — at Manchester United (Premier League)
 DTSTART:20261010T163000Z
 DTEND:20261010T184500Z
 BEGIN:VALARM
-ACTION:DISPLAYDESCRIPTION:⚽ Tottenham — at Manchester United (Premier League) — 5 days before
+ACTION:DISPLAY
+DESCRIPTION:⚽ Tottenham — at Manchester United (Premier League) — 5 days before
 TRIGGER:-P5D
 END:VALARM
 BEGIN:VALARM
@@ -2494,7 +2495,8 @@ DESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 5 days before
 TRIGGER:-P5D
 END:VALARM
 BEGIN:VALARM
-ACTION:DISPLAYDESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 1 day before
+ACTION:DISPLAY
+DESCRIPTION:🏎️ F1 — Turkish GP — Race — TBA — 1 day before
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
